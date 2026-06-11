@@ -1,0 +1,7 @@
+# El motor de diagnóstico usa solo la librería estándar de Python (3.9+).
+# No requiere dependencias externas.
+#
+# Si más adelante agregas visualizaciones o exportación a Excel, descomenta:
+# pandas>=2.0
+# matplotlib>=3.7
+# openpyxl>=3.1

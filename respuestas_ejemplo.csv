@@ -1,0 +1,19 @@
+dimension,pregunta,puntaje
+estrategia,Existe un plan anual formalizado y comunicado,3
+estrategia,Hay presupuesto por centro de costo,3
+estrategia,La planificación de temporada está documentada,2.5
+indicadores,Existen KPIs definidos y monitoreados,2
+indicadores,La calidad de los datos es confiable,2
+indicadores,Hay reportería periódica y automatizada,2.5
+procesos,Los procesos operacionales están estandarizados,3.5
+procesos,Existe trazabilidad de producto,3.5
+procesos,Hay control de calidad documentado,3
+costos,Se costea por centro de costo,2.5
+costos,Se controlan las mermas,2.5
+costos,Se calculan márgenes por línea de producto,3
+personas,Los roles y responsabilidades están definidos,3
+personas,Existe plan de capacitación,2.5
+personas,Se gestiona el conocimiento crítico,3.5
+tecnologia,Los sistemas están integrados,2
+tecnologia,Hay automatización de tareas repetitivas,2
+tecnologia,Existe respaldo y seguridad de la información,3
